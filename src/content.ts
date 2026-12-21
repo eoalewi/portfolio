@@ -253,3 +253,6 @@ export const stats = [
   { value: "20k+", label: "Employees served by TimeSync services" },
   { value: "45%", label: "API latency cut at TimeSync" },
 ];
+
+// Access key from https://web3forms.com (safe to publish). Leave empty to use the visitor's email app.
+export const contactFormKey: string = "b7296bfa-0875-4c7b-b2c9-c339c5007c35";
