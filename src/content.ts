@@ -125,13 +125,22 @@ export const experience = [
     "period": "Sep 2026 – Present",
     "role": "Backend Engineer",
     "company": "Automaark",
-    "summary": "I work on the backend of DirectStay, a stay booking platform. I built much of its new **Pricing microservice**: it prices each night, applies discounts and coupons, explains every line of a quote and **signs it** so it can't be altered later, with a shared event library carrying changes between services. I'm now building the **Booking service** that relies on those prices.\n\nIn the main platform I've built **passkeys** and Google and Apple sign-in, guest messaging and safety tools, reviews, arrival details for check-in, verifiable booking receipts and saved-stay collections with price-drop alerts.",
-    "tags": ["NestJS", "TypeScript", "PostgreSQL", "TypeORM", "gRPC", "Redis", "BullMQ", "OpenTelemetry"]
+    "summary": "I build core parts of a new **Pricing microservice** for DirectStay, a stay booking platform, covering nightly rates, discounts, coupons and itemised quotes, with **Ed25519 signatures** and expiry checks that catch altered or out-of-date prices before dates are held. Services talk through a shared outbox relay and a BullMQ event bus.\n\nOn the main platform I added **passkey**, Google and Apple sign-in, and delivered guest features such as check-in arrival details, verifiable receipts, reviews, messaging safety tools and price-drop alerts.",
+    "tags": [
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "TypeORM",
+      "gRPC",
+      "Redis",
+      "BullMQ",
+      "OpenTelemetry"
+    ]
   },
   {
-    "period": "Dec 2024 – Aug 2026",
+    "period": "Jan 2025 – Aug 2026",
     "role": "Backend Lead Engineer",
-    "company": "TimeSync",
+    "company": "LogaXP",
     "summary": "I led the backend behind payroll, attendance and authentication for **20,000+ employees**. Redis caching and query profiling brought average API latency down by **45%**, while a new OAuth2 and JWT access model improved role enforcement accuracy by **98%**. I also automated payroll pipelines, removing **30%** of manual processing time, and connected biometric attendance devices through RabbitMQ workers.",
     "tags": [
       "NestJS",
@@ -144,7 +153,7 @@ export const experience = [
     ]
   },
   {
-    "period": "Jul 2024 – Dec 2024",
+    "period": "Jan 2025 – Jul 2025",
     "role": "Backend Engineer (Contract)",
     "company": "Oneflare Tech Solution",
     "summary": "I built an offline-first point of sale backend that handles **1,200+ retail transactions a day** and syncs itself with **99.7% reliability**. It talks to terminals, barcode scanners and printers, streams stock and sales updates in real time, and has a replication and snapshot recovery plan that cut downtime risk by **60%**.",
@@ -159,8 +168,8 @@ export const experience = [
     ]
   },
   {
-    "period": "May 2024 – Dec 2024",
-    "role": "Backend Engineer (Contract)",
+    "period": "Jan 2024 – May 2025",
+    "role": "Backend Engineer",
     "company": "Zap Technologies",
     "summary": "I developed a content API built for **150k+ monthly users** with responses under **150ms**, and a Redis layer that cut read latency by **40%**. Moving the monolith to microservices took deployments from **12 minutes to under 3**.",
     "tags": [
@@ -250,8 +259,8 @@ export const about = [
 
 export const stats = [
   { value: "6+", label: "Years of experience" },
-  { value: "20k+", label: "Employees served by TimeSync services" },
-  { value: "45%", label: "API latency cut at TimeSync" },
+  { value: "20k+", label: "Employees served by LogaXP services" },
+  { value: "45%", label: "API latency cut at LogaXP" },
 ];
 
 // Access key from https://web3forms.com (safe to publish). Leave empty to use the visitor's email app.
