@@ -8,7 +8,7 @@ export const profile = {
     "Backend engineer building reliable APIs and distributed systems for fintech, HR, healthtech and retail.",
   current: "Automaark",
   email: "alewitosino208@gmail.com",
-  photo: "/profile.png",
+  photo: "/profile.jpg",
   resume: "/resume.pdf",
   socials: [
     { label: "GitHub", href: "https://github.com/eoalewi" },
